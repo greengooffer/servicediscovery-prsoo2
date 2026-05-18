@@ -1,0 +1,4 @@
+<inbound>
+  <base />
+  <set-backend-service base-url="http://product-service" />
+</inbound>
